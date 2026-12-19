@@ -1,0 +1,23 @@
+# Indicators of Compromise (Defanged) -- Coach / ResilientClient TLS Loader
+# TLP:CLEAR | Date: 2026-12-19
+
+[Network]
+31.77.168[.]10
+vm220936.hosted-by.qwins[.]co
+
+[File Hashes - Stage 2 Loader (Network.exe)]
+SHA256: 97e6203463756a2b3f0f456ab91bceaf63bca081ee6626c6b29f07f7cb37b6f0
+MD5:    f154cb382d1256fe98404685f5633bf5
+
+[File Hashes - Stage 1 Deterministic Decoy Files (unseeded MSVC rand)]
+config_0.dat (1024 B): 53cb2b7b5f1936be06c3359af17b5fb3f3c755985f85c21e8d737be35dd49994
+config_1.dat (2048 B): 55a24c578f79196a3257e8e516582d47397ca0148399ba8168555f19ecd39b1f
+config_2.dat (3072 B): 3b4b073aa5bb17e402f1cfc51c30362606a8d5d5b56bbc6a5077e3d08af7e172
+config_3.dat (4096 B): af4645a49e804b13f8295b731b8ba953ba110712aeedc80f1a04da1061cefc6a
+config_4.dat (5120 B): c2cdc0721f6b3a9a4696af35f13038e1affadc82cf08d9590b33ed76a0d81569
+
+[Host & Build Artifacts]
+C:\Users\danar\OneDrive\<non-ASCII>\Sources\Add\coach\x64\Release\coach.pdb
+%LOCALAPPDATA%\<3-4 random lowercase chars>\downloads\Network.exe
+%LOCALAPPDATA%\<3-4 random lowercase chars>\optimization_log.txt
+\delete_me.bat
